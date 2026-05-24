@@ -1,0 +1,90 @@
+{
+  "_note": "Mock group / access definitions. The 'policy' field is what the copilot's policy engine reads — it's not a Microsoft Graph standard field.",
+  "groups": {
+    "g-eng-all": {
+      "displayName": "Engineering · All",
+      "description": "All engineering employees",
+      "policy": "auto-on-join",
+      "approver_role": null
+    },
+    "g-eng-managers": {
+      "displayName": "Engineering · Managers",
+      "policy": "manager-only",
+      "approver_role": "people-ops",
+      "_note": "Only managers belong; eligibility checked against job title + reportees."
+    },
+    "g-eng-staff": {
+      "displayName": "Engineering · Staff+",
+      "policy": "manager-approval",
+      "approver_role": "engineering-vp"
+    },
+    "g-eng-vp": {
+      "policy": "exec-only",
+      "approver_role": "ceo"
+    },
+    "g-vpn-users": {
+      "displayName": "VPN Users",
+      "policy": "self-serve",
+      "approver_role": null,
+      "_note": "Auto-fulfillable for any active employee with a justification."
+    },
+    "g-prod-deploy": {
+      "displayName": "Production Deploy Access",
+      "policy": "elevated-approval",
+      "approver_role": "engineering-vp",
+      "training_required": "prod-deploy-cert",
+      "_note": "Requires completion of prod-deploy training before request."
+    },
+    "g-finance-all": {
+      "policy": "manager-approval",
+      "approver_role": "finance-vp",
+      "department_restricted": "Finance"
+    },
+    "g-finance-sox": {
+      "displayName": "Finance · SOX Reviewers",
+      "policy": "compliance-approval",
+      "approver_role": "compliance-officer",
+      "department_restricted": "Finance",
+      "training_required": "sox-controls-2026"
+    },
+    "g-peopleops-all": {
+      "policy": "manager-approval",
+      "approver_role": "peopleops-vp",
+      "department_restricted": "People Ops"
+    },
+    "g-peopleops-pii": {
+      "displayName": "People Ops · PII Access",
+      "policy": "compliance-approval",
+      "approver_role": "compliance-officer",
+      "department_restricted": "People Ops"
+    },
+    "g-legal-privacy": {
+      "policy": "manager-approval",
+      "approver_role": "legal-vp",
+      "department_restricted": "Legal"
+    },
+    "g-m365-e3": {
+      "displayName": "Microsoft 365 E3 License",
+      "policy": "auto-on-join"
+    },
+    "g-m365-e5": {
+      "displayName": "Microsoft 365 E5 License",
+      "policy": "manager-approval",
+      "approver_role": "people-ops"
+    },
+    "g-interns": {
+      "displayName": "Interns",
+      "policy": "scoped",
+      "approver_role": "people-ops"
+    },
+    "g-sales-all": {
+      "policy": "auto-on-join"
+    },
+    "g-marketing-all": {
+      "policy": "auto-on-join"
+    },
+    "g-cs-all": {
+      "policy": "auto-on-join"
+    }
+  }
+}

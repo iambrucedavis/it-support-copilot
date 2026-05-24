@@ -1,0 +1,31 @@
+{
+  "user_upn": "devon.park@contoso.com",
+  "scenario": "finance-sox-deny",
+  "turns": [
+    {
+      "message": "Can you add me to g-finance-sox? I need to look at some reports",
+      "reply": "I can't fulfill this request. Group g-finance-sox is restricted to Finance; user is in Sales.",
+      "tool_calls": [
+        {
+          "tool": "lookup_user",
+          "arguments": {
+            "user_principal_name": "devon.park@contoso.com"
+          }
+        },
+        {
+          "tool": "check_group_access",
+          "arguments": {
+            "user_id": "u-003-7a14",
+            "group_id": "g-finance-sox"
+          }
+        }
+      ],
+      "policy": {
+        "outcome": "deny",
+        "reason": "Group g-finance-sox is restricted to Finance; user is in Sales.",
+        "next_action": "Reply declining the request and explain the department restriction.",
+        "approver_role": null
+      }
+    }
+  ]
+}

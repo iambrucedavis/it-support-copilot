@@ -1,0 +1,84 @@
+{
+  "articles": [
+    {
+      "id": "KB-IT-001",
+      "title": "Reset your password",
+      "tags": ["password", "auth", "self-service"],
+      "self_service": true,
+      "summary": "Reset your own password at https://aka.ms/sspr. Requires a registered MFA method. If locked out, contact IT.",
+      "body": "Go to https://aka.ms/sspr while signed out. Enter your work email. Verify with your registered MFA method (Authenticator, phone, or backup code). Choose a new password meeting the policy (14+ chars, mixed case, number, symbol; no last 10 passwords). Sign in again with the new password — sessions on managed devices refresh automatically within 60 minutes."
+    },
+    {
+      "id": "KB-IT-002",
+      "title": "Install approved software",
+      "tags": ["software", "self-service", "company-portal"],
+      "self_service": true,
+      "summary": "Approved software installs without admin approval via the Company Portal app.",
+      "body": "Open Company Portal on your managed device. Browse or search for the app (Slack, Figma, VS Code, etc.). Click Install. Installs land within 5–10 minutes. If the app isn't listed, it requires a software request — open one via the IT Self-Service portal with business justification."
+    },
+    {
+      "id": "KB-IT-003",
+      "title": "Request VPN access",
+      "tags": ["vpn", "access", "self-service", "network"],
+      "self_service": true,
+      "summary": "VPN access is self-serve for active employees. Justification required for the audit trail.",
+      "body": "VPN access is fulfilled automatically for any active employee. Submit the request through this Copilot or the IT Self-Service portal with a one-line business justification. Access is granted within 10 minutes. Your manager is notified. VPN client install instructions are at https://aka.ms/contoso-vpn."
+    },
+    {
+      "id": "KB-IT-004",
+      "title": "Request access to a SharePoint site",
+      "tags": ["sharepoint", "access", "approval-required"],
+      "self_service": false,
+      "summary": "SharePoint site access requires the site owner's approval. Copilot routes the request.",
+      "body": "Each SharePoint site has a designated owner (visible on the site's About page). Send a request via the Copilot — it will identify the owner, send the approval request, and update you when granted. Median time to grant: 4 business hours."
+    },
+    {
+      "id": "KB-IT-005",
+      "title": "Production deploy access",
+      "tags": ["production", "deploy", "elevated", "training-required"],
+      "self_service": false,
+      "summary": "Production deploy access requires VP Engineering approval and completion of the prod-deploy training.",
+      "body": "Prerequisites: (1) completion of the Production Deploy Certification module in Workday Learning, (2) Staff Engineer or higher, (3) VP Engineering approval. Average turnaround: 2 business days after training completion. Access is reviewed quarterly."
+    },
+    {
+      "id": "KB-IT-006",
+      "title": "MFA reset",
+      "tags": ["mfa", "auth", "self-service"],
+      "self_service": true,
+      "summary": "Re-enroll your MFA at https://aka.ms/mfasetup. If you've lost all factors, IT must reset it.",
+      "body": "If you still have access to any registered MFA method, go to https://aka.ms/mfasetup and add/remove methods. If you've lost all methods (new phone, no backup codes), submit an IT ticket — verification by your manager is required before reset."
+    },
+    {
+      "id": "KB-IT-007",
+      "title": "Laptop replacement",
+      "tags": ["hardware", "laptop", "ticket-required"],
+      "self_service": false,
+      "summary": "Laptop replacement requests open an IT hardware ticket.",
+      "body": "Open a hardware ticket via the Copilot with: serial number, issue description, urgency. Replacement laptops ship within 2 business days for Tier 1 issues (won't boot, screen dead, etc.) and 5 business days otherwise. Loaner available at Seattle HQ same-day."
+    },
+    {
+      "id": "KB-IT-008",
+      "title": "Onboard a new direct report",
+      "tags": ["onboarding", "manager", "new-hire"],
+      "self_service": false,
+      "summary": "Manager-initiated. The Copilot pre-populates the standard onboarding access request.",
+      "body": "As a manager, send a message with the new hire's start date and intended role. The Copilot drafts the onboarding access bundle (Engineering: g-eng-all, VPN, M365 E5, GitHub seat; Sales: g-sales-all, Salesforce seat, etc.). Review and submit — fulfillment is auto-staged for the start date."
+    },
+    {
+      "id": "KB-IT-009",
+      "title": "Offboarding / disable account",
+      "tags": ["offboarding", "manager", "compliance"],
+      "self_service": false,
+      "summary": "Manager-initiated. Disables the account, revokes sessions, archives the mailbox.",
+      "body": "Submit via Copilot with the departing employee's UPN and last day. The action runs at end-of-day on the last day: sign-in disabled, all sessions revoked, mailbox set to forwarding for 90 days, group memberships archived. People Ops is auto-notified."
+    },
+    {
+      "id": "KB-IT-010",
+      "title": "Conference room booking issues",
+      "tags": ["calendar", "rooms", "self-service"],
+      "self_service": true,
+      "summary": "Most room issues are calendar-permission problems. Try the workaround first.",
+      "body": "If a conference room invite isn't being accepted, the room's mailbox probably has an auto-accept rule that conflicts with your request. Workaround: invite the room as an Optional attendee and use 'Find a Time' to spot conflicts. If it persists, open an IT ticket — the room mailbox needs an admin reset."
+    }
+  ]
+}

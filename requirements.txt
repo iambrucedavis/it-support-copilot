@@ -1,0 +1,17 @@
+# Core agent runtime
+openai>=1.50.0                # Azure OpenAI + public OpenAI (same SDK)
+
+# Microsoft stack — used in production mode
+botbuilder-core>=4.16.0       # Bot Framework adapter for Teams
+msgraph-sdk>=1.0.0            # Microsoft Graph SDK
+azure-identity>=1.17.0        # DefaultAzureCredential for Graph + Azure OpenAI
+
+# Web layer
+fastapi>=0.115.0
+uvicorn>=0.30.0
+pydantic>=2.8.0
+
+# Demo / dev
+python-dotenv>=1.0.0
+typer>=0.12.0                 # CLI for the demo script
+rich>=13.7.0                  # pretty terminal output

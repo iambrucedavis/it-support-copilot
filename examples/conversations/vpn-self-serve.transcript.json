@@ -1,0 +1,37 @@
+{
+  "user_upn": "bryan.jenkins@contoso.com",
+  "scenario": "vpn-self-serve",
+  "turns": [
+    {
+      "message": "I need VPN access for working from home this week",
+      "reply": "Try this: VPN access is self-serve for active employees. Justification required for the audit trail. (ref KB-IT-003)",
+      "tool_calls": [
+        {
+          "tool": "lookup_user",
+          "arguments": {
+            "user_principal_name": "bryan.jenkins@contoso.com"
+          }
+        },
+        {
+          "tool": "search_kb",
+          "arguments": {
+            "query": "vpn"
+          }
+        },
+        {
+          "tool": "check_group_access",
+          "arguments": {
+            "user_id": "u-001-9f2c",
+            "group_id": "g-vpn-users"
+          }
+        }
+      ],
+      "policy": {
+        "outcome": "self_serve",
+        "reason": "KB article KB-IT-003 covers this \u2014 fully self-service.",
+        "next_action": "Send the KB summary + body in the reply. Reference id KB-IT-003.",
+        "approver_role": null
+      }
+    }
+  ]
+}

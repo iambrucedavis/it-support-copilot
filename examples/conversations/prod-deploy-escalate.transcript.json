@@ -1,0 +1,31 @@
+{
+  "user_upn": "alex.thompson@contoso.com",
+  "scenario": "prod-deploy-escalate",
+  "turns": [
+    {
+      "message": "I need access to production deploy so I can ship the new build",
+      "reply": "This needs engineering-vp approval \u2014 I've routed the request. Reason: Group g-prod-deploy policy 'elevated-approval' requires engineering-vp approval.",
+      "tool_calls": [
+        {
+          "tool": "lookup_user",
+          "arguments": {
+            "user_principal_name": "alex.thompson@contoso.com"
+          }
+        },
+        {
+          "tool": "check_group_access",
+          "arguments": {
+            "user_id": "u-007-e52d",
+            "group_id": "g-prod-deploy"
+          }
+        }
+      ],
+      "policy": {
+        "outcome": "escalate",
+        "reason": "Group g-prod-deploy policy 'elevated-approval' requires engineering-vp approval.",
+        "next_action": "Open an approval request routed to engineering-vp; notify the user of expected SLA.",
+        "approver_role": "engineering-vp"
+      }
+    }
+  ]
+}

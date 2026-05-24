@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "0.1.0",
+  "id": "00000000-0000-0000-0000-000000000000",
+  "packageName": "com.contoso.itsupportcopilot",
+  "developer": {
+    "name": "Contoso IT",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "IT Support",
+    "full": "Contoso IT Support Copilot"
+  },
+  "description": {
+    "short": "Ask any IT question — VPN, password, access requests.",
+    "full": "Internal AI assistant for IT support. Handles password resets, VPN access, software installs, group access requests, and laptop tickets. Auto-fulfills self-service requests; escalates anything that needs approval to the right owner with full context."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#0066FF",
+  "bots": [
+    {
+      "botId": "REPLACE_WITH_AZURE_BOT_APP_ID",
+      "scopes": ["personal", "team", "groupChat"],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": ["personal"],
+          "commands": [
+            { "title": "Reset password", "description": "Walk me through resetting my password" },
+            { "title": "Request VPN", "description": "Add me to the VPN group" },
+            { "title": "Install software", "description": "How do I install approved apps?" },
+            { "title": "Reset MFA", "description": "I need to re-register my MFA" }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": [
+    "your-tenant.azurewebsites.net"
+  ]
+}

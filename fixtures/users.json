@@ -1,0 +1,158 @@
+{
+  "_note": "Mock Microsoft Graph user records. Shape matches Graph /users/{id} response (subset). All IDs and addresses are synthetic.",
+  "users": [
+    {
+      "id": "u-001-9f2c",
+      "userPrincipalName": "bryan.jenkins@contoso.com",
+      "displayName": "Bryan Jenkins",
+      "givenName": "Bryan",
+      "surname": "Jenkins",
+      "department": "Engineering",
+      "jobTitle": "Senior Software Engineer",
+      "manager": "u-014-6e1a",
+      "officeLocation": "Seattle HQ",
+      "accountEnabled": true,
+      "memberOf": ["g-eng-all", "g-vpn-users", "g-m365-e5"]
+    },
+    {
+      "id": "u-002-3d8b",
+      "userPrincipalName": "rachel.morgan@contoso.com",
+      "displayName": "Rachel Morgan",
+      "department": "Engineering",
+      "jobTitle": "Engineering Manager",
+      "manager": "u-014-6e1a",
+      "memberOf": ["g-eng-all", "g-eng-managers", "g-vpn-users", "g-m365-e5"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-003-7a14",
+      "userPrincipalName": "devon.park@contoso.com",
+      "displayName": "Devon Park",
+      "department": "Sales",
+      "jobTitle": "Senior Account Executive",
+      "manager": "u-015-2b7d",
+      "memberOf": ["g-sales-all", "g-vpn-users", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-004-c0f2",
+      "userPrincipalName": "maya.reyes@contoso.com",
+      "displayName": "Maya Reyes",
+      "department": "Customer Success",
+      "jobTitle": "Director of Customer Success",
+      "manager": "u-016-9c33",
+      "memberOf": ["g-cs-all", "g-cs-leads", "g-vpn-users", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-005-be71",
+      "userPrincipalName": "jordan.liu@contoso.com",
+      "displayName": "Jordan Liu",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer II",
+      "manager": "u-002-3d8b",
+      "memberOf": ["g-eng-all", "g-vpn-users", "g-m365-e5"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-006-44a8",
+      "userPrincipalName": "priya.sharma@contoso.com",
+      "displayName": "Priya Sharma",
+      "department": "Marketing",
+      "jobTitle": "Content Marketing Manager",
+      "manager": "u-017-d119",
+      "memberOf": ["g-marketing-all", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-007-e52d",
+      "userPrincipalName": "alex.thompson@contoso.com",
+      "displayName": "Alex Thompson",
+      "department": "Engineering",
+      "jobTitle": "Software Engineer I",
+      "manager": "u-002-3d8b",
+      "memberOf": ["g-eng-all", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-008-7b3c",
+      "userPrincipalName": "sasha.kim@contoso.com",
+      "displayName": "Sasha Kim",
+      "department": "Finance",
+      "jobTitle": "Senior Financial Analyst",
+      "manager": "u-018-a4e7",
+      "memberOf": ["g-finance-all", "g-finance-sox", "g-vpn-users", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-009-1f55",
+      "userPrincipalName": "morgan.lee@contoso.com",
+      "displayName": "Morgan Lee",
+      "department": "People Ops",
+      "jobTitle": "People Operations Partner",
+      "manager": "u-019-3b88",
+      "memberOf": ["g-peopleops-all", "g-peopleops-pii", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-010-8a2e",
+      "userPrincipalName": "kai.nakamura@contoso.com",
+      "displayName": "Kai Nakamura",
+      "department": "Engineering",
+      "jobTitle": "Staff Engineer",
+      "manager": "u-014-6e1a",
+      "memberOf": ["g-eng-all", "g-eng-staff", "g-prod-deploy", "g-vpn-users", "g-m365-e5"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-011-6c91",
+      "userPrincipalName": "intern.summer2026@contoso.com",
+      "displayName": "Avery Chen (Intern)",
+      "department": "Engineering",
+      "jobTitle": "Engineering Intern",
+      "manager": "u-005-be71",
+      "memberOf": ["g-interns", "g-m365-e3"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-012-9d04",
+      "userPrincipalName": "casey.rivera@contoso.com",
+      "displayName": "Casey Rivera",
+      "department": "Legal",
+      "jobTitle": "Senior Counsel — Privacy",
+      "manager": "u-020-5e2f",
+      "memberOf": ["g-legal-all", "g-legal-privacy", "g-m365-e5"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-013-2a17",
+      "userPrincipalName": "former.employee@contoso.com",
+      "displayName": "Former Employee (disabled)",
+      "department": "Sales",
+      "jobTitle": null,
+      "manager": null,
+      "memberOf": [],
+      "accountEnabled": false
+    },
+    {
+      "id": "u-014-6e1a",
+      "userPrincipalName": "stephen.vargas@contoso.com",
+      "displayName": "Stephen Vargas",
+      "department": "Engineering",
+      "jobTitle": "VP Engineering",
+      "manager": null,
+      "memberOf": ["g-eng-all", "g-eng-vp", "g-vpn-users", "g-m365-e5"],
+      "accountEnabled": true
+    },
+    {
+      "id": "u-016-9c33",
+      "userPrincipalName": "amanda.foster@contoso.com",
+      "displayName": "Amanda Foster",
+      "department": "Customer Success",
+      "jobTitle": "VP Customer Success",
+      "manager": null,
+      "memberOf": ["g-cs-all", "g-cs-vp", "g-m365-e5"],
+      "accountEnabled": true
+    }
+  ]
+}
